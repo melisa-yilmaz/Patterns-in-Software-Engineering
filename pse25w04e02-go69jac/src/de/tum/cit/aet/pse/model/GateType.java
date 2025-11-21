@@ -1,0 +1,11 @@
+package de.tum.cit.aet.pse.model;
+
+/**
+ * Just an enumeration listing the possible gate types
+ */
+public enum GateType {
+	//different logics/types of gates
+	AND,
+	OR,
+	XOR
+}
